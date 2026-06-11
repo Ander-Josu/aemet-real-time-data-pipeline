@@ -1,0 +1,51 @@
+# =========================
+# Secrets / environment
+# =========================
+.env
+config/.env
+config/.env.airflow
+*.env
+
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# =========================
+# Local caches / generated data
+# =========================
+config/aemet_observations_cache.json
+tmp/
+temp/
+*.log
+
+# =========================
+# Backups / old local versions
+# =========================
+*_backup_*
+dashboard/app_backup_before_capitals.py
+gold/gold_aggregation_backup_before_dedup.py
+
+# =========================
+# Airflow experimental files
+# =========================
+airflow/
+docker-compose.airflow.yml
+
+# =========================
+# Alternative / old compose files
+# =========================
+docker-compose-simple.yml
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store

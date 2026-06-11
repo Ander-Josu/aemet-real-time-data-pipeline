@@ -1,0 +1,8 @@
+kafka-python
+python-dotenv
+requests
+boto3
+pymongo
+streamlit
+pandas
+plotly
